@@ -1,0 +1,50 @@
+/* CSS مركزي لكل الصفحات */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #0a0a0a, #1a1a2e);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: #ff00ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  background: #111;
+  padding: 10px 20px;
+}
+
+nav a {
+  color: #00ffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff00ff;
+  text-decoration: underline;
+}
+
+button {
+  background: linear-gradient(to right, #ff00ff, #00ffff);
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255,0,255,0.5);
+}
+
+section {
+  padding: 50px 20px;
+}
